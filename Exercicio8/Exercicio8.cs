@@ -25,10 +25,7 @@ class Program
                 Console.WriteLine($"{palavraFormatada[i]}:{contador}");
                 letrasVerificadas += palavraFormatada[i];
             }
-
         }
-
-
     }
 }
 
