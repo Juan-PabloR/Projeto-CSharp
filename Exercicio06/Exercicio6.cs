@@ -20,7 +20,7 @@ class Program
         }
         if (encontrado)
         {
-            Console.WriteLine($"O nome {nome} foi encontrado no índece {indiceEncontrado}.");
+            Console.WriteLine($"O nome {nome} foi encontrado no índice {indiceEncontrado}.");
         }
         else
         {
